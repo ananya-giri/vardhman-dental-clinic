@@ -719,7 +719,7 @@ function WhatsAppMockup() {
               Reschedule
             </button>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Dr.+Vardhman+Dental+Clinic+Odhav"
+              href="https://www.google.com/maps/search/?api=1&query=Vardhman+Dental+Clinic+%26+Implant+Center+Odhav"
               target="_blank"
               rel="noreferrer"
               className="block w-full py-2 hover:bg-slate-50"
@@ -748,7 +748,7 @@ function WhatsAppMockup() {
             Tomorrow, 11:00 AM. See you at Vardhman Dental Clinic & Implant Center, Odhav.
           </p>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Dr.+Vardhman+Dental+Clinic+Odhav"
+            href="https://www.google.com/maps/search/?api=1&query=Vardhman+Dental+Clinic+%26+Implant+Center+Odhav"
             target="_blank"
             rel="noreferrer"
             className="mt-2 flex items-center gap-1 rounded-lg bg-[#EFF7F8] px-2.5 py-1.5 text-[10px] font-bold text-[#1D7A8A]"

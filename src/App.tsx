@@ -1046,9 +1046,7 @@ function Site({
                   <ToothIcon className="h-6 w-6" />
                 </span>
                 <p className="text-xl font-extrabold uppercase leading-tight tracking-tight md:text-2xl">
-                  Vardhman Dental Clinic & Implant Center
-                  <br />
-                  &amp; Implant Centre
+                  Vardhman Dental Clinic &amp; Implant Center
                 </p>
               </div>
               <p className="mt-3 text-sm font-semibold text-teal-300">{CLINIC_INFO.tagline}</p>
